@@ -1,0 +1,26 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+
+# SQLite DB
+*.db
+/**/*.db
+
+# Editor/temp
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.swp
+
+# Dependency directories
+vendor/
+
+# Docker
+**/docker-compose*.yml
+
+# Build artifacts
+/app
